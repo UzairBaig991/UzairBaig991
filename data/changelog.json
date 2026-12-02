@@ -12,5 +12,26 @@
   "repo": "Prescripto",
   "url": "https://github.com/UzairBaig991/Prescripto",
   "msg": "feat: add Doctor Portal, digital prescriptions, reviews, rescheduling, search & clinic analytics"
+ },
+ {
+  "t": "2026-12-02T22:45:47Z",
+  "kind": "push",
+  "repo": "Smart-Clinic-Management-System",
+  "url": "https://github.com/UzairBaig991/Smart-Clinic-Management-System",
+  "msg": "style: format SmartClinicManagement.java"
+ },
+ {
+  "t": "2026-12-02T22:45:47Z",
+  "kind": "push",
+  "repo": "EcoSwap-MAD-Project",
+  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project",
+  "msg": "Update app"
+ },
+ {
+  "t": "2026-12-02T22:45:47Z",
+  "kind": "push",
+  "repo": "Prescripto",
+  "url": "https://github.com/UzairBaig991/Prescripto",
+  "msg": "feat: add saved doctors, patient medical profile, support inbox, patients directory, CSV export & password change"
  }
 ]

@@ -56,7 +56,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [RoyalLudo](https://github.com/UzairBaig991/RoyalLudo) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [RoyalLudo](https://github.com/UzairBaig991/RoyalLudo)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -206,8 +206,8 @@ mindmap
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Prescripto** | JavaScript | Nov 26, 2026 | [Code](https://github.com/UzairBaig991/Prescripto) |
-| **Smart Clinic Management System** | JavaScript | Nov 25, 2026 | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
+| **Smart Clinic Management System** | JavaScript | Dec 2, 2026 | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
+| **Prescripto** | JavaScript | Dec 2, 2026 | [Code](https://github.com/UzairBaig991/Prescripto) |
 | **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
 | **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
 | **Type Forge** | JavaScript | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Type-Forge) |
@@ -254,7 +254,7 @@ mindmap
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **EcoSwap MAD Project** | Dart | Nov 26, 2026 | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **EcoSwap MAD Project** | Dart | Dec 2, 2026 | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
 | **RoyalLudo** | TypeScript | Nov 26, 2026 | [Code](https://github.com/UzairBaig991/RoyalLudo) |
 | **LudoVerse** | TypeScript | Nov 13, 2026 | [Code](https://github.com/UzairBaig991/LudoVerse) |
 | **Mobile App Development** | Dart | Nov 13, 2026 | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
@@ -432,6 +432,9 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add saved doctors, patient medical profile, support inbox, patients direct | Dec 2, 22:45 |
+| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 2, 22:45 |
+| 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | style: format SmartClinicManagement.java | Dec 2, 22:45 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add Doctor Portal, digital prescriptions, reviews, rescheduling, search &  | Nov 26, 21:46 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Nov 26, 21:46 |
 <!-- CHANGES:END -->
@@ -484,14 +487,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
-| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Nov 26, 2026 |
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add Doctor Portal, digital prescriptions, reviews, rescheduling, | JavaScript | Nov 26, 2026 |
+| [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | style: format SmartClinicManagement.java | JavaScript | Dec 2, 2026 |
+| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 2, 2026 |
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add saved doctors, patient medical profile, support inbox, patie | JavaScript | Dec 2, 2026 |
 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Unify Expo Go mobile app with live Desktop/Server Royal Ludo game via  | TypeScript | Nov 26, 2026 |
-| [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | feat: add Ctrl+K command palette, inline edit/reschedule modals, CSV e | JavaScript | Nov 25, 2026 |
 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add live interactive GitHub dashboard | HTML | Nov 25, 2026 |
 | [**Artificial-Intelligence-Lab**](https://github.com/UzairBaig991/Artificial-Intelligence-Lab) | Tenth Lab Linear Regression | Python | Nov 18, 2026 |
 
-<sub>⏱ Auto-updated Dec 2, 2026 01:12 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 2, 2026 22:45 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
