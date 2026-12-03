@@ -33,5 +33,12 @@
   "repo": "Prescripto",
   "url": "https://github.com/UzairBaig991/Prescripto",
   "msg": "feat: add saved doctors, patient medical profile, support inbox, patients directory, CSV export & password change"
+ },
+ {
+  "t": "2026-12-03T21:51:21Z",
+  "kind": "push",
+  "repo": "RoyalLudo",
+  "url": "https://github.com/UzairBaig991/RoyalLudo",
+  "msg": "Remove unused react-native-reanimated to fix EAS Android Gradle build"
  }
 ]
