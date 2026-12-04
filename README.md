@@ -56,7 +56,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[RoyalLudo](https://github.com/UzairBaig991/RoyalLudo) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator) · [RoyalLudo](https://github.com/UzairBaig991/RoyalLudo)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -206,8 +206,8 @@ mindmap
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
+| **Prescripto** | JavaScript | Dec 4, 2026 | [Code](https://github.com/UzairBaig991/Prescripto) |
 | **Smart Clinic Management System** | JavaScript | Dec 2, 2026 | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
-| **Prescripto** | JavaScript | Dec 2, 2026 | [Code](https://github.com/UzairBaig991/Prescripto) |
 | **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
 | **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
 | **Type Forge** | JavaScript | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Type-Forge) |
@@ -229,9 +229,9 @@ mindmap
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
+| **OS Simulator** | JavaScript | Dec 4, 2026 | [Code](https://github.com/UzairBaig991/OS-Simulator) |
 | **Artificial Intelligence Lab**<br/><sub>In this repository, i have uploaded my AI lab tasks in which i can create the simple programs using python and other languages.</sub> | Python | Nov 18, 2026 | [Code](https://github.com/UzairBaig991/Artificial-Intelligence-Lab) |
 | **Lexical Analyzer** | C++ | Nov 18, 2026 | [Code](https://github.com/UzairBaig991/Lexical-Analyzer) |
-| **OS Simulator** | JavaScript | Nov 18, 2026 | [Code](https://github.com/UzairBaig991/OS-Simulator) |
 | **WebProgramming10th Week** | PHP | Oct 29, 2026 | [Code](https://github.com/UzairBaig991/WebProgramming10th-Week) |
 | **WebProgramming8th Week** | PHP | Oct 29, 2026 | [Code](https://github.com/UzairBaig991/WebProgramming8th-Week) |
 | **WebProgramming6th Week** | PHP | Oct 29, 2026 | [Code](https://github.com/UzairBaig991/WebProgramming6th-Week) |
@@ -254,8 +254,8 @@ mindmap
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **RoyalLudo** | TypeScript | Dec 3, 2026 | [Code](https://github.com/UzairBaig991/RoyalLudo) |
-| **EcoSwap MAD Project** | Dart | Dec 2, 2026 | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **EcoSwap MAD Project** | Dart | Dec 4, 2026 | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **RoyalLudo** | TypeScript | Dec 4, 2026 | [Code](https://github.com/UzairBaig991/RoyalLudo) |
 | **LudoVerse** | TypeScript | Nov 13, 2026 | [Code](https://github.com/UzairBaig991/LudoVerse) |
 | **Mobile App Development** | Dart | Nov 13, 2026 | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
 | **Quiz Android App** | Kotlin | Aug 18, 2026 | [Code](https://github.com/UzairBaig991/Quiz-Android-App) |
@@ -432,12 +432,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for Android AP | Dec 4, 10:51 |
+| 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | Dec 4, 10:51 |
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: harden & test WhatsApp messaging, add Next-Visit Banner, Booking Summary & | Dec 4, 10:51 |
+| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 4, 10:51 |
 | 🚀 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Remove unused react-native-reanimated to fix EAS Android Gradle build | Dec 3, 21:51 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add saved doctors, patient medical profile, support inbox, patients direct | Dec 2, 22:45 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 2, 22:45 |
 | 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | style: format SmartClinicManagement.java | Dec 2, 22:45 |
-| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add Doctor Portal, digital prescriptions, reviews, rescheduling, search &  | Nov 26, 21:46 |
-| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Nov 26, 21:46 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -488,14 +490,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
-| [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Remove unused react-native-reanimated to fix EAS Android Gradle build | TypeScript | Dec 3, 2026 |
+| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 4, 2026 |
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: harden & test WhatsApp messaging, add Next-Visit Banner, Booking | JavaScript | Dec 4, 2026 |
+| [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 |
+| [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for  | TypeScript | Dec 4, 2026 |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | style: format SmartClinicManagement.java | JavaScript | Dec 2, 2026 |
-| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 2, 2026 |
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add saved doctors, patient medical profile, support inbox, patie | JavaScript | Dec 2, 2026 |
 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add live interactive GitHub dashboard | HTML | Nov 25, 2026 |
-| [**Artificial-Intelligence-Lab**](https://github.com/UzairBaig991/Artificial-Intelligence-Lab) | Tenth Lab Linear Regression | Python | Nov 18, 2026 |
 
-<sub>⏱ Auto-updated Dec 3, 2026 21:51 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 4, 2026 10:51 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics

@@ -1,6 +1,27 @@
 {
+ "EcoSwap-MAD-Project": {
+  "pushed": "2026-12-04T05:51:00Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "Dart",
+  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project"
+ },
+ "Prescripto": {
+  "pushed": "2026-12-04T05:48:47Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/UzairBaig991/Prescripto"
+ },
+ "OS-Simulator": {
+  "pushed": "2026-12-04T05:35:01Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/UzairBaig991/OS-Simulator"
+ },
  "RoyalLudo": {
-  "pushed": "2026-12-03T11:39:44Z",
+  "pushed": "2026-12-04T05:07:24Z",
   "stars": 0,
   "forks": 0,
   "lang": "TypeScript",
@@ -12,20 +33,6 @@
   "forks": 0,
   "lang": "JavaScript",
   "url": "https://github.com/UzairBaig991/Smart-Clinic-Management-System"
- },
- "EcoSwap-MAD-Project": {
-  "pushed": "2026-12-02T09:44:48Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "Dart",
-  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project"
- },
- "Prescripto": {
-  "pushed": "2026-12-02T09:04:57Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "JavaScript",
-  "url": "https://github.com/UzairBaig991/Prescripto"
  },
  "Portfolio": {
   "pushed": "2026-11-25T10:11:53Z",
@@ -47,13 +54,6 @@
   "forks": 0,
   "lang": "C++",
   "url": "https://github.com/UzairBaig991/Lexical-Analyzer"
- },
- "OS-Simulator": {
-  "pushed": "2026-11-18T07:04:38Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "JavaScript",
-  "url": "https://github.com/UzairBaig991/OS-Simulator"
  },
  "LudoVerse": {
   "pushed": "2026-11-13T11:54:07Z",

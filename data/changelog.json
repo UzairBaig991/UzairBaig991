@@ -40,5 +40,33 @@
   "repo": "RoyalLudo",
   "url": "https://github.com/UzairBaig991/RoyalLudo",
   "msg": "Remove unused react-native-reanimated to fix EAS Android Gradle build"
+ },
+ {
+  "t": "2026-12-04T10:51:25Z",
+  "kind": "push",
+  "repo": "EcoSwap-MAD-Project",
+  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project",
+  "msg": "Update app"
+ },
+ {
+  "t": "2026-12-04T10:51:25Z",
+  "kind": "push",
+  "repo": "Prescripto",
+  "url": "https://github.com/UzairBaig991/Prescripto",
+  "msg": "feat: harden & test WhatsApp messaging, add Next-Visit Banner, Booking Summary & Health Tools"
+ },
+ {
+  "t": "2026-12-04T10:51:25Z",
+  "kind": "push",
+  "repo": "OS-Simulator",
+  "url": "https://github.com/UzairBaig991/OS-Simulator",
+  "msg": "Update"
+ },
+ {
+  "t": "2026-12-04T10:51:25Z",
+  "kind": "push",
+  "repo": "RoyalLudo",
+  "url": "https://github.com/UzairBaig991/RoyalLudo",
+  "msg": "Add custom 3D Royal Ludo app icon & install react-native-worklets for Android APK build"
  }
 ]
