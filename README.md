@@ -56,7 +56,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator) · [RoyalLudo](https://github.com/UzairBaig991/RoyalLudo)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[Portfolio](https://github.com/UzairBaig991/Portfolio) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -296,13 +296,12 @@ mindmap
 </details>
 
 <details>
-<summary><b>🖥️ Portfolio Sites (3)</b></summary>
+<summary><b>🖥️ Portfolio Sites (2)</b></summary>
 <br/>
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Portfolio**<br/><sub>This is my personal portfolio website in which I can talk about my all the journey from school level to university level.</sub> | HTML | Nov 25, 2026 | [Code](https://github.com/UzairBaig991/Portfolio) |
-| **Portfolio Updated** | – | Jul 2, 2026 | [Code](https://github.com/UzairBaig991/Portfolio-Updated) |
+| **Portfolio**<br/><sub>This is my personal portfolio website in which I can talk about my all the journey from school level to university level.</sub> | HTML | Dec 8, 2026 | [Code](https://github.com/UzairBaig991/Portfolio) |
 | **UzairBaig.github.io** | CSS | Jan 18, 2025 | [Code](https://github.com/UzairBaig991/UzairBaig.github.io) |
 
 </details>
@@ -432,14 +431,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🗑️ | **Portfolio-Updated** | Repository removed or made private | Dec 8, 15:51 |
+| 🚀 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | Dec 8, 15:51 |
 | 🚀 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for Android AP | Dec 4, 10:51 |
 | 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | Dec 4, 10:51 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: harden & test WhatsApp messaging, add Next-Visit Banner, Booking Summary & | Dec 4, 10:51 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 4, 10:51 |
 | 🚀 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Remove unused react-native-reanimated to fix EAS Android Gradle build | Dec 3, 21:51 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: add saved doctors, patient medical profile, support inbox, patients direct | Dec 2, 22:45 |
-| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 2, 22:45 |
-| 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | style: format SmartClinicManagement.java | Dec 2, 22:45 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -490,14 +489,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
+| [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 |
 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 4, 2026 |
 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: harden & test WhatsApp messaging, add Next-Visit Banner, Booking | JavaScript | Dec 4, 2026 |
 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 |
 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for  | TypeScript | Dec 4, 2026 |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | style: format SmartClinicManagement.java | JavaScript | Dec 2, 2026 |
-| [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add live interactive GitHub dashboard | HTML | Nov 25, 2026 |
 
-<sub>⏱ Auto-updated Dec 8, 2026 04:31 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 8, 2026 15:51 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
