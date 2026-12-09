@@ -93,62 +93,13 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,php,py,java,kotlin,dart,cpp,c&theme=dark" alt="Languages"/>
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: languages, web and mobile, databases, design tools and core computer science"/>
 
-**Web & Mobile**<br/>
-<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,androidstudio,flutter&theme=dark" alt="Web and Mobile"/>
+<br/><br/>
 
-**Backend & Databases**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,firebase&theme=dark" alt="Backend"/>
-
-**Design & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,postman,linux&theme=dark" alt="Tools"/>
+<img src="assets/skills-map.svg" width="100%" alt="Skills map: languages, web, mobile, computer science and design"/>
 
 </div>
-
-### 🧠 Core Computer Science
-
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0e75b6?style=flat-square)
-![OS](https://img.shields.io/badge/Operating%20Systems-2c5364?style=flat-square)
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-6f42c1?style=flat-square)
-![Compilers](https://img.shields.io/badge/Compiler%20Construction-d73a49?style=flat-square)
-![Web](https://img.shields.io/badge/Web%20Programming-e36209?style=flat-square)
-![Mobile](https://img.shields.io/badge/Mobile%20App%20Development-2ea44f?style=flat-square)
-![HCI](https://img.shields.io/badge/HCI%20%26%20Computer%20Graphics-db61a2?style=flat-square)
-![SE](https://img.shields.io/badge/Software%20Engineering-1BA0D7?style=flat-square)
-
-### 🗺️ Skills Map
-
-```mermaid
-mindmap
-  root((Uzair Baig))
-    Languages
-      C++
-      Python
-      JavaScript
-      Kotlin
-      Dart
-      PHP
-      Java
-    Web
-      React.js
-      Node.js
-      HTML and CSS
-      Bootstrap
-    Mobile
-      Flutter
-      Android Studio
-    Computer Science
-      Data Structures
-      Operating Systems
-      Artificial Intelligence
-      Compilers
-    Design
-      Figma
-      UI and UX
-      HCI
-```
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -314,16 +265,11 @@ mindmap
 <a name="journey"></a>
 <img src="assets/h-journey.svg" width="100%" alt="🛣️ My Journey"/>
 
-<!-- Built from your repository history. EDIT any milestone to match your story. -->
+<div align="center">
 
-```mermaid
-timeline
-    title My Journey as a Developer
-    2024 : Started shipping code : DSA, Assembly and COA labs : First collaboration project
-    2025 : Algorithms, HCI and Computer Graphics : First full-stack app, Prescripto
-    2026 : 30+ projects shipped : Internships at Arch Technologies and Syntecxhub : Cisco C++ certified
-    Next : Growing into UI and UX design : Building bigger, polished products
-```
+<img src="assets/journey.svg" width="100%" alt="My journey as a developer from 2024 to the next goals"/>
+
+</div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
