@@ -6,7 +6,14 @@ on:
   workflow_dispatch:           # lets you run it by hand from the Actions tab
   repository_dispatch:         # lets other repos trigger an instant refresh
     types: [repo-updated]
+  watch:
+    types: [started]
+  fork:
+  create:
+  delete:
+  issues:
   push:
+    branches: [main]
     paths:
       - "scripts/generate_stats.py"
       - ".github/workflows/update-stats.yml"

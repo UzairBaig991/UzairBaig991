@@ -354,6 +354,14 @@ def write_extra(token, days=None):
     langs = fetch_languages(repos, token)
     write_svg("top-langs", langs_card_svg(langs))
     try:
+        write_svg("activity-graph", activity_graph_svg(days or []))
+        write_svg("trophies", trophies_svg(info, days or [], own, langs))
+        write_svg("live-badges", badges_svg(info, own))
+        write_svg("typing", typing_svg(["Hi there! I'm Uzair Baig", "BS Software Engineering @ Riphah", "Full-Stack & Mobile Developer",
+                                         "Cisco C++ Certified", "Open to internships & collaborations"]))
+    except Exception as e:
+        print("widgets skipped:", repr(e))
+    try:
         cur = streaks(days)[0] if days else 0
         commits = fetch_commits(own_repos(repos), token)
         info2 = dict(info, streak=cur)
@@ -480,6 +488,131 @@ def radar_svg(repos, log):
           f'<text x="572" y="439" font-family="{MONO}" font-size="12" fill="#28c840">LIVE · last sync {stamp}</text>')
     extra = ('<radialGradient id="sweep" cx="0" cy="0" r="1"><stop offset="0" stop-color="#36BCF7" stop-opacity=".0"/><stop offset="1" stop-color="#36BCF7" stop-opacity=".35"/></radialGradient>')
     return frame(W, H, b, extra)
+
+
+# ---------------------------------------------------------------- self-hosted replacements for external widgets
+def activity_graph_svg(days, n=60):
+    """Animated area chart of daily contributions for the last n days (replaces the external activity graph)."""
+    W, H = 1000, 340
+    recent = days[-n:] if days else []
+    if not recent:
+        return frame(W, H, f'<text x="500" y="170" text-anchor="middle" font-family="{FONT}" font-size="18" fill="#8b949e">Waiting for contribution data…</text>')
+    vals = [c for _, c in recent]
+    mx = max(max(vals), 1)
+    x0, x1, base, top = 60, 960, 270, 110
+    step = (x1 - x0) / max(len(vals) - 1, 1)
+    pts = [(x0 + i * step, base - (base - top) * v / mx) for i, v in enumerate(vals)]
+    # smooth-ish path through points
+    d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}"
+    for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+        xm = (xa + xb) / 2
+        d += f" C{xm:.1f},{ya:.1f} {xm:.1f},{yb:.1f} {xb:.1f},{yb:.1f}"
+    area = d + f" L{pts[-1][0]:.1f},{base} L{pts[0][0]:.1f},{base} Z"
+    total, active = sum(vals), sum(1 for v in vals if v)
+    pk = vals.index(max(vals))
+    b = (f'<text x="40" y="52" font-family="{FONT}" font-size="24" font-weight="700" fill="#e6edf3">Contribution Activity</text>'
+         f'<text x="40" y="76" font-family="{FONT}" font-size="14" fill="#8b949e">Last {len(vals)} days · {total} contributions · active on {active} days</text>'
+         f'<text x="960" y="52" text-anchor="end" font-family="{FONT}" font-size="14" fill="#f7b731">Best day: {vals[pk]} on {recent[pk][0].strftime("%b %-d")}</text>')
+    for g in range(0, mx + 1, max(1, mx // 4)):
+        gy = base - (base - top) * g / mx
+        b += (f'<line x1="{x0}" y1="{gy:.1f}" x2="{x1}" y2="{gy:.1f}" stroke="#fff" stroke-opacity=".07"/>'
+              f'<text x="{x0-10}" y="{gy+4:.1f}" text-anchor="end" font-family="{MONO}" font-size="11" fill="#6e7681">{g}</text>')
+    b += (f'<path d="{area}" fill="url(#areaG)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin=".6s" dur="1s" fill="freeze"/></path>'
+          f'<path d="{d}" fill="none" stroke="#36BCF7" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">'
+          f'<animate attributeName="stroke-dashoffset" from="1" to="0" dur="1.8s" fill="freeze"/></path>')
+    for i, (x, y) in enumerate(pts):
+        if vals[i]:
+            b += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="#fff" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{0.8+i*0.02:.2f}s" dur=".3s" fill="freeze"/></circle>')
+    px, py = pts[pk]
+    b += (f'<circle cx="{px:.1f}" cy="{py:.1f}" r="6" fill="#f7b731"><animate attributeName="r" values="6;11;6" dur="2s" repeatCount="indefinite"/></circle>'
+          f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4" fill="#fff"/>')
+    for i in range(0, len(recent), max(1, len(recent) // 8)):
+        b += f'<text x="{pts[i][0]:.1f}" y="{base+20}" text-anchor="middle" font-family="{MONO}" font-size="11" fill="#8b949e">{recent[i][0].strftime("%b %-d")}</text>'
+    # moving scan line
+    b += (f'<line y1="{top-10}" y2="{base}" stroke="#8b5cf6" stroke-opacity=".5" stroke-width="2"><animate attributeName="x1" values="{x0};{x1};{x0}" dur="9s" repeatCount="indefinite"/>'
+          f'<animate attributeName="x2" values="{x0};{x1};{x0}" dur="9s" repeatCount="indefinite"/></line>')
+    extra = '<linearGradient id="areaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36BCF7" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>'
+    return frame(W, H, b, extra)
+
+
+TIERS = ["C", "B", "A", "S"]
+
+
+def trophies_svg(info, days, repos, langs):
+    """Seven achievement cards computed from live data (replaces the external trophy widget)."""
+    best = streaks(days)[2] if days else 0
+    stars = info.get("stars", 0)
+    items = [
+        ("Commits", info.get("commits", 0), (10, 100, 500, 1000), "#36BCF7", "💻"),
+        ("Repos", info.get("repos", 0), (5, 20, 50, 100), "#8b5cf6", "📦"),
+        ("Stars", stars, (1, 10, 50, 200), "#f7b731", "⭐"),
+        ("Best Streak", best, (3, 7, 30, 100), "#ff7b72", "🔥"),
+        ("Followers", info.get("followers", 0), (1, 10, 50, 200), "#db61a2", "👥"),
+        ("Languages", len(langs or []), (2, 4, 7, 12), "#28c840", "🧬"),
+        ("Pull Requests", info.get("prs", 0), (1, 10, 50, 200), "#1BA0D7", "🔀"),
+    ]
+    W, H, cw = 1000, 210, 124
+    gap = (W - 80 - 7 * cw) / 6
+    b = f'<text x="40" y="44" font-family="{FONT}" font-size="22" font-weight="700" fill="#e6edf3">Achievements</text>'
+    b += f'<text x="960" y="44" text-anchor="end" font-family="{FONT}" font-size="13" fill="#8b949e">Tiers C → B → A → S, computed from live GitHub data</text>'
+    for i, (name, val, th, col, icon) in enumerate(items):
+        t = sum(1 for x in th if val >= x)
+        tier = TIERS[t - 1] if t else "–"
+        x = 40 + i * (cw + gap)
+        nxt = th[t] if t < 4 else None
+        prog = 1.0 if nxt is None else (val - (th[t - 1] if t else 0)) / (nxt - (th[t - 1] if t else 0))
+        bw = int((cw - 28) * max(0.04, min(prog, 1)))
+        b += (f'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="{3+i*.35:.2f}s" repeatCount="indefinite"/>'
+              f'<rect x="{x:.1f}" y="64" width="{cw}" height="130" rx="14" fill="{col}" fill-opacity=".09" stroke="{col}" stroke-opacity=".45" stroke-width="2"/>'
+              f'<text x="{x+cw/2:.1f}" y="98" text-anchor="middle" font-size="26">{icon}</text>'
+              f'<text x="{x+cw/2:.1f}" y="130" text-anchor="middle" font-family="{FONT}" font-size="30" font-weight="800" fill="{col}">{val}</text>'
+              f'<text x="{x+cw/2:.1f}" y="150" text-anchor="middle" font-family="{FONT}" font-size="12" fill="#c9d1d9">{esc(name)}</text>'
+              f'<rect x="{x+14:.1f}" y="164" width="{cw-28}" height="5" rx="2.5" fill="#fff" fill-opacity=".1"/>'
+              f'<rect x="{x+14:.1f}" y="164" width="{bw}" height="5" rx="2.5" fill="{col}"><animate attributeName="width" from="0" to="{bw}" dur="1.2s" fill="freeze"/></rect>'
+              f'<text x="{x+cw-12:.1f}" y="84" text-anchor="end" font-family="{MONO}" font-size="13" font-weight="800" fill="{col}">{tier}</text>'
+              f'<text x="{x+cw/2:.1f}" y="185" text-anchor="middle" font-family="{MONO}" font-size="10" fill="#6e7681">{"MAX" if nxt is None else "next " + str(nxt)}</text></g>')
+    return frame(W, H, b)
+
+
+def badges_svg(info, repos):
+    """Live status pills (followers, repos, stars, commits, last push, open to work)."""
+    last = max((r["pushed_at"] for r in repos), default=None)
+    ago = "–"
+    if last:
+        secs = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds()
+        ago = f"{int(secs//60)}m ago" if secs < 3600 else f"{int(secs//3600)}h ago" if secs < 86400 else f"{int(secs//86400)}d ago"
+    items = [("Followers", info.get("followers", 0), "#36BCF7"), ("Public Repos", info.get("repos", 0), "#8b5cf6"),
+             ("Stars", info.get("stars", 0), "#f7b731"), ("Commits", info.get("commits", 0), "#28c840"),
+             ("Last Push", ago, "#ff7b72"), ("Status", "Open to Work", "#28c840")]
+    H, x, b = 40, 2, ""
+    for lab, val, col in items:
+        val = str(val)
+        lw, vw = len(lab) * 7 + 24, len(val) * 8 + 24
+        b += (f'<rect x="{x}" y="4" width="{lw+vw}" height="32" rx="16" fill="#161b22"/>'
+              f'<path d="M{x+lw},4 H{x+lw+vw-16} A16,16 0 0 1 {x+lw+vw-16},36 H{x+lw} Z" fill="{col}"/>'
+              f'<rect x="{x}" y="4" width="{lw+vw}" height="32" rx="16" fill="none" stroke="{col}" stroke-opacity=".6"/>'
+              f'<text x="{x+lw/2:.1f}" y="25" text-anchor="middle" font-family="{FONT}" font-size="13" fill="#c9d1d9">{esc(lab)}</text>'
+              f'<text x="{x+lw+vw/2:.1f}" y="25" text-anchor="middle" font-family="{FONT}" font-size="13" font-weight="700" fill="#08090f">{esc(val)}</text>')
+        x += lw + vw + 10
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{x}" height="{H}" viewBox="0 0 {x} {H}">{b}</svg>\n'
+
+
+def typing_svg(lines):
+    """Self-hosted typewriter tagline that cycles through lines (replaces the external typing widget)."""
+    W, H, per = 900, 56, 4.0
+    total = per * len(lines)
+    defs_ = ""
+    body = ""
+    for i, ln in enumerate(lines):
+        t0, t1 = i * per / total, (i + 1) * per / total
+        w = max(40, len(ln) * 14.6 + 16)
+        defs_ += (f'<clipPath id="tc{i}"><rect x="{(W-w)/2:.1f}" y="0" height="{H}" width="0">'
+                  f'<animate attributeName="width" values="0;0;{w:.1f};{w:.1f};0" keyTimes="0;{t0:.4f};{t0+(t1-t0)*.55:.4f};{t1:.4f};1" dur="{total}s" repeatCount="indefinite"/></rect></clipPath>')
+        body += (f'<g clip-path="url(#tc{i})"><text x="{W/2}" y="36" text-anchor="middle" font-family="Consolas, \'Courier New\', monospace" font-size="24" font-weight="700" fill="url(#tg)">{esc(ln)}</text></g>')
+    body += f'<rect y="14" width="3" height="30" fill="#36BCF7"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/><animate attributeName="x" values="{W/2}" dur="1s" repeatCount="indefinite"/></rect>'
+    body = body.replace(f'<rect y="14" width="3" height="30" fill="#36BCF7"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/><animate attributeName="x" values="{W/2}" dur="1s" repeatCount="indefinite"/></rect>', "")
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><defs>'
+            f'<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#36BCF7"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>{defs_}</defs>{body}</svg>')
 
 
 def write_svg(name, content):

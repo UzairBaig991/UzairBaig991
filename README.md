@@ -7,16 +7,12 @@
 <img src="assets/banner.svg" width="100%" alt="Uzair Baig - Software Engineer, Full-Stack and Mobile Developer"/>
 
 <a href="https://uzairbaig991.github.io/Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3200&pause=1100&color=36BCF7&center=true&vCenter=true&width=820&height=50&lines=Hi+there!+I'm+Uzair+Baig+%F0%9F%91%8B;BS+SE+%40+Riphah+International+University+%F0%9F%8E%93;I+build+web+%26+mobile+apps+%F0%9F%92%BB;I+love+clean+UI+and+great+UX+%F0%9F%8E%A8;Cisco+C%2B%2B+Certified+%E2%9C%85;Ex-Intern+%40+Arch+Technologies+%26+Syntecxhub+%F0%9F%92%BC" alt="Typing intro" />
+  <img src="assets/typing.svg" width="900" alt="Hi there! I'm Uzair Baig. BS Software Engineering student, full-stack and mobile developer, open to internships"/>
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=UzairBaig991&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/UzairBaig991?label=Followers&style=for-the-badge&logo=github&color=2c5364)
-![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FUzairBaig991&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=203a43)
-![Certified](https://img.shields.io/badge/Cisco-C%2B%2B%20Certified-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=for-the-badge)
+<img src="assets/live-badges.svg" alt="Live status: followers, public repos, stars, commits, last push, open to work"/>
 
 <br/>
 
@@ -521,11 +517,11 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=UzairBaig991&theme=react-dark&hide_border=true&area=true&bg_color=0f2027&color=36BCF7&line=36BCF7&point=ffffff" alt="Activity Graph" width="100%"/>
+<a href="https://uzairbaig991.github.io/Portfolio/dashboard/"><img src="assets/activity-graph.svg" width="100%" alt="Contribution activity over the last 60 days"/></a>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=UzairBaig991&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies"/>
+<img src="assets/trophies.svg" width="100%" alt="Achievements computed from live GitHub data"/>
 
 </div>
 
