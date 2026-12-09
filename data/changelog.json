@@ -82,5 +82,19 @@
   "repo": "Portfolio-Updated",
   "url": "",
   "msg": "Repository removed or made private"
+ },
+ {
+  "t": "2026-12-09T06:48:10Z",
+  "kind": "push",
+  "repo": "Smart-Clinic-Management-System",
+  "url": "https://github.com/UzairBaig991/Smart-Clinic-Management-System",
+  "msg": "docs(readme): add keyboard shortcuts and REST API endpoints reference"
+ },
+ {
+  "t": "2026-12-09T06:48:10Z",
+  "kind": "push",
+  "repo": "EcoSwap-MAD-Project",
+  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project",
+  "msg": "Update app"
  }
 ]
