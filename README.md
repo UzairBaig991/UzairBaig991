@@ -52,7 +52,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[StockWise-AI](https://github.com/UzairBaig991/StockWise-AI) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [StockWise-AI](https://github.com/UzairBaig991/StockWise-AI) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -192,7 +192,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **EcoSwap MAD Project** | Dart | Dec 9, 2026 · 11:50 AM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **EcoSwap MAD Project** | Dart | Dec 10, 2026 · 4:49 PM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
 | **RoyalLudo** | TypeScript | Dec 4, 2026 · 10:07 AM PKT | [Code](https://github.com/UzairBaig991/RoyalLudo) |
 | **LudoVerse** | TypeScript | Nov 13, 2026 · 4:54 PM PKT | [Code](https://github.com/UzairBaig991/LudoVerse) |
 | **Mobile App Development** | Dart | Nov 13, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
@@ -364,6 +364,7 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 10, 20:05 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twilio + auto- | Dec 10, 11:48 |
 | 🚀 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SVG gauge, O | Dec 10, 11:48 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/uploads | Dec 10, 04:30 |
@@ -371,7 +372,6 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | docs: document env templates, test scripts, and backend security features | Dec 9, 13:33 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 9, 06:48 |
 | 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | Dec 9, 06:48 |
-| 🗑️ | **Portfolio-Updated** | Repository removed or made private | Dec 8, 15:51 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -422,14 +422,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
+| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 10, 2026 · 4:48 PM PKT |
 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SV | Python | Dec 10, 2026 · 4:39 PM PKT |
 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twil | JavaScript | Dec 10, 2026 · 4:03 PM PKT |
-| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 9, 2026 · 11:49 AM PKT |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | JavaScript | Dec 9, 2026 · 11:36 AM PKT |
 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 · 6:56 PM PKT |
 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 · 10:34 AM PKT |
 
-<sub>⏱ Auto-updated Dec 10, 2026 11:48 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 10, 2026 20:05 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
