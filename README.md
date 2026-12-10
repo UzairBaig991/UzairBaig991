@@ -52,7 +52,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[Prescripto](https://github.com/UzairBaig991/Prescripto) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System) · [Portfolio](https://github.com/UzairBaig991/Portfolio)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[StockWise-AI](https://github.com/UzairBaig991/StockWise-AI) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -144,20 +144,20 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Prescripto** | JavaScript | Dec 9, 2026 | [Code](https://github.com/UzairBaig991/Prescripto) |
-| **Smart Clinic Management System** | JavaScript | Dec 9, 2026 | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
-| **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
-| **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
-| **Type Forge** | JavaScript | Sep 24, 2026 | [Code](https://github.com/UzairBaig991/Type-Forge) |
-| **MediCare** | HTML | Aug 28, 2026 | [Code](https://github.com/UzairBaig991/MediCare-) |
-| **Camping and Outdoor Adventure Planner** | JavaScript | Aug 19, 2026 | [Code](https://github.com/UzairBaig991/Camping-and-Outdoor-Adventure-Planner) |
-| **UzairMart** | HTML | Jul 31, 2026 | [Code](https://github.com/UzairBaig991/UzairMart) |
-| **Time Zone Converter** | JavaScript | Jun 10, 2026 | [Code](https://github.com/UzairBaig991/Time-Zone-Converter) |
-| **RecuPaws**<br/><sub>It is the Simple animal charity website for donations of animals.</sub> | HTML | Jun 9, 2026 | [Code](https://github.com/UzairBaig991/RecuPaws) |
-| **Gym Website**<br/><sub>This is my Simple Gym Website.</sub> | HTML | Jun 9, 2026 | [Code](https://github.com/UzairBaig991/Gym-Website) |
-| **pharmacare** | JavaScript | May 4, 2026 | [Code](https://github.com/UzairBaig991/pharmacare) |
-| **Connect Hub**<br/><sub>Simple Social Media Platform in which user can sent friend request to the users, posts the images and other things, like and dislike the posts and also comment on this.</sub> | JavaScript | Apr 6, 2026 | [Code](https://github.com/UzairBaig991/Connect-Hub) |
-| **MUSIC PLAYLIST**<br/><sub>Uzair’s Music Player is a complete, professional-grade web application that successfully meets and exceeds the initial requirements. </sub> | HTML | Apr 4, 2026 | [Code](https://github.com/UzairBaig991/MUSIC-PLAYLIST) |
+| **Prescripto** | JavaScript | Dec 10, 2026 · 4:03 PM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
+| **Smart Clinic Management System** | JavaScript | Dec 9, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
+| **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 · 4:27 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
+| **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 · 3:52 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
+| **Type Forge** | JavaScript | Sep 24, 2026 · 3:44 PM PKT | [Code](https://github.com/UzairBaig991/Type-Forge) |
+| **MediCare** | HTML | Aug 28, 2026 · 10:48 AM PKT | [Code](https://github.com/UzairBaig991/MediCare-) |
+| **Camping and Outdoor Adventure Planner** | JavaScript | Aug 19, 2026 · 11:18 AM PKT | [Code](https://github.com/UzairBaig991/Camping-and-Outdoor-Adventure-Planner) |
+| **UzairMart** | HTML | Jul 31, 2026 · 3:56 PM PKT | [Code](https://github.com/UzairBaig991/UzairMart) |
+| **Time Zone Converter** | JavaScript | Jun 10, 2026 · 1:52 PM PKT | [Code](https://github.com/UzairBaig991/Time-Zone-Converter) |
+| **RecuPaws**<br/><sub>It is the Simple animal charity website for donations of animals.</sub> | HTML | Jun 9, 2026 · 4:07 PM PKT | [Code](https://github.com/UzairBaig991/RecuPaws) |
+| **Gym Website**<br/><sub>This is my Simple Gym Website.</sub> | HTML | Jun 9, 2026 · 3:02 PM PKT | [Code](https://github.com/UzairBaig991/Gym-Website) |
+| **pharmacare** | JavaScript | May 4, 2026 · 7:48 PM PKT | [Code](https://github.com/UzairBaig991/pharmacare) |
+| **Connect Hub**<br/><sub>Simple Social Media Platform in which user can sent friend request to the users, posts the images and other things, like and dislike the posts and also comment on this.</sub> | JavaScript | Apr 6, 2026 · 4:30 PM PKT | [Code](https://github.com/UzairBaig991/Connect-Hub) |
+| **MUSIC PLAYLIST**<br/><sub>Uzair’s Music Player is a complete, professional-grade web application that successfully meets and exceeds the initial requirements. </sub> | HTML | Apr 4, 2026 · 5:56 PM PKT | [Code](https://github.com/UzairBaig991/MUSIC-PLAYLIST) |
 
 </details>
 
@@ -167,22 +167,22 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **OS Simulator** | JavaScript | Dec 4, 2026 | [Code](https://github.com/UzairBaig991/OS-Simulator) |
-| **Artificial Intelligence Lab**<br/><sub>In this repository, i have uploaded my AI lab tasks in which i can create the simple programs using python and other languages.</sub> | Python | Nov 18, 2026 | [Code](https://github.com/UzairBaig991/Artificial-Intelligence-Lab) |
-| **Lexical Analyzer** | C++ | Nov 18, 2026 | [Code](https://github.com/UzairBaig991/Lexical-Analyzer) |
-| **WebProgramming10th Week** | PHP | Oct 29, 2026 | [Code](https://github.com/UzairBaig991/WebProgramming10th-Week) |
-| **WebProgramming8th Week** | PHP | Oct 29, 2026 | [Code](https://github.com/UzairBaig991/WebProgramming8th-Week) |
-| **WebProgramming6th Week** | PHP | Oct 29, 2026 | [Code](https://github.com/UzairBaig991/WebProgramming6th-Week) |
-| **PHP Practice** | PHP | Oct 18, 2026 | [Code](https://github.com/UzairBaig991/PHP-Practice) |
-| **Web Programming** | HTML | Oct 14, 2026 | [Code](https://github.com/UzairBaig991/Web-Programming) |
-| **AnalysisofAlgorithmSE** | HTML | May 31, 2025 | [Code](https://github.com/UzairBaig991/AnalysisofAlgorithmSE) |
-| **ALLSOFTWAREPROJECTS1** | Python | May 31, 2025 | [Code](https://github.com/UzairBaig991/ALLSOFTWAREPROJECTS1) |
-| **HCI And ComputerGraphics** | HTML | May 4, 2025 | [Code](https://github.com/UzairBaig991/HCI-And-ComputerGraphics) |
-| **ASM Project** | Assembly | Dec 6, 2024 | [Code](https://github.com/UzairBaig991/ASM-Project) |
-| **DSA Final Project Collaboration** | C++ | Nov 22, 2024 | [Code](https://github.com/UzairBaig991/DSA-Final-Project-Collaboration) |
-| **COALLABTASKS** | Assembly | Nov 20, 2024 | [Code](https://github.com/UzairBaig991/COALLABTASKS) |
-| **DSALATASKS** | C++ | Nov 5, 2024 | [Code](https://github.com/UzairBaig991/DSALATASKS) |
-| **PROJECTS** | C++ | Oct 30, 2024 | [Code](https://github.com/UzairBaig991/PROJECTS) |
+| **OS Simulator** | JavaScript | Dec 4, 2026 · 10:35 AM PKT | [Code](https://github.com/UzairBaig991/OS-Simulator) |
+| **Artificial Intelligence Lab**<br/><sub>In this repository, i have uploaded my AI lab tasks in which i can create the simple programs using python and other languages.</sub> | Python | Nov 18, 2026 · 3:28 PM PKT | [Code](https://github.com/UzairBaig991/Artificial-Intelligence-Lab) |
+| **Lexical Analyzer** | C++ | Nov 18, 2026 · 1:41 PM PKT | [Code](https://github.com/UzairBaig991/Lexical-Analyzer) |
+| **WebProgramming10th Week** | PHP | Oct 29, 2026 · 5:02 PM PKT | [Code](https://github.com/UzairBaig991/WebProgramming10th-Week) |
+| **WebProgramming8th Week** | PHP | Oct 29, 2026 · 3:54 PM PKT | [Code](https://github.com/UzairBaig991/WebProgramming8th-Week) |
+| **WebProgramming6th Week** | PHP | Oct 29, 2026 · 3:52 PM PKT | [Code](https://github.com/UzairBaig991/WebProgramming6th-Week) |
+| **PHP Practice** | PHP | Oct 18, 2026 · 5:16 PM PKT | [Code](https://github.com/UzairBaig991/PHP-Practice) |
+| **Web Programming** | HTML | Oct 14, 2026 · 4:09 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming) |
+| **AnalysisofAlgorithmSE** | HTML | May 31, 2025 · 12:18 PM PKT | [Code](https://github.com/UzairBaig991/AnalysisofAlgorithmSE) |
+| **ALLSOFTWAREPROJECTS1** | Python | May 31, 2025 · 12:11 PM PKT | [Code](https://github.com/UzairBaig991/ALLSOFTWAREPROJECTS1) |
+| **HCI And ComputerGraphics** | HTML | May 4, 2025 · 9:59 PM PKT | [Code](https://github.com/UzairBaig991/HCI-And-ComputerGraphics) |
+| **ASM Project** | Assembly | Dec 6, 2024 · 10:43 AM PKT | [Code](https://github.com/UzairBaig991/ASM-Project) |
+| **DSA Final Project Collaboration** | C++ | Nov 22, 2024 · 12:58 PM PKT | [Code](https://github.com/UzairBaig991/DSA-Final-Project-Collaboration) |
+| **COALLABTASKS** | Assembly | Nov 20, 2024 · 12:15 PM PKT | [Code](https://github.com/UzairBaig991/COALLABTASKS) |
+| **DSALATASKS** | C++ | Nov 5, 2024 · 4:30 PM PKT | [Code](https://github.com/UzairBaig991/DSALATASKS) |
+| **PROJECTS** | C++ | Oct 30, 2024 · 10:16 AM PKT | [Code](https://github.com/UzairBaig991/PROJECTS) |
 
 </details>
 
@@ -192,15 +192,15 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **EcoSwap MAD Project** | Dart | Dec 9, 2026 | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
-| **RoyalLudo** | TypeScript | Dec 4, 2026 | [Code](https://github.com/UzairBaig991/RoyalLudo) |
-| **LudoVerse** | TypeScript | Nov 13, 2026 | [Code](https://github.com/UzairBaig991/LudoVerse) |
-| **Mobile App Development** | Dart | Nov 13, 2026 | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
-| **Quiz Android App** | Kotlin | Aug 18, 2026 | [Code](https://github.com/UzairBaig991/Quiz-Android-App) |
-| **Crypto Currency** | Kotlin | Aug 9, 2026 | [Code](https://github.com/UzairBaig991/Crypto-Currency) |
-| **Recipe Finder** | Dart | Jul 3, 2026 | [Code](https://github.com/UzairBaig991/Recipe-Finder) |
-| **Simple To Do App** | HTML | Mar 24, 2026 | [Code](https://github.com/UzairBaig991/Simple-To-Do-App) |
-| **To Do App**<br/><sub>A modern, user-friendly to-do list application built with HTML, CSS, and JavaScript for the frontend, and Node.js with Express for a simple backend. Tasks are persistently stored in a JSON file, allowing data to survive page refreshes without a full database.</sub> | JavaScript | Mar 9, 2026 | [Code](https://github.com/UzairBaig991/To-Do-App) |
+| **EcoSwap MAD Project** | Dart | Dec 9, 2026 · 11:50 AM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **RoyalLudo** | TypeScript | Dec 4, 2026 · 10:07 AM PKT | [Code](https://github.com/UzairBaig991/RoyalLudo) |
+| **LudoVerse** | TypeScript | Nov 13, 2026 · 4:54 PM PKT | [Code](https://github.com/UzairBaig991/LudoVerse) |
+| **Mobile App Development** | Dart | Nov 13, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
+| **Quiz Android App** | Kotlin | Aug 18, 2026 · 3:03 PM PKT | [Code](https://github.com/UzairBaig991/Quiz-Android-App) |
+| **Crypto Currency** | Kotlin | Aug 9, 2026 · 5:06 PM PKT | [Code](https://github.com/UzairBaig991/Crypto-Currency) |
+| **Recipe Finder** | Dart | Jul 3, 2026 · 3:48 PM PKT | [Code](https://github.com/UzairBaig991/Recipe-Finder) |
+| **Simple To Do App** | HTML | Mar 24, 2026 · 2:09 PM PKT | [Code](https://github.com/UzairBaig991/Simple-To-Do-App) |
+| **To Do App**<br/><sub>A modern, user-friendly to-do list application built with HTML, CSS, and JavaScript for the frontend, and Node.js with Express for a simple backend. Tasks are persistently stored in a JSON file, allowing data to survive page refreshes without a full database.</sub> | JavaScript | Mar 9, 2026 · 11:54 AM PKT | [Code](https://github.com/UzairBaig991/To-Do-App) |
 
 </details>
 
@@ -210,12 +210,12 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Notes App**<br/><sub>This is the simple notes app in which the user can delete, add and edit notes.</sub> | JavaScript | Jul 2, 2026 | [Code](https://github.com/UzairBaig991/Syntecxhub-Notes-App) |
-| **E commerce store** | JavaScript | May 12, 2026 | [Code](https://github.com/UzairBaig991/Syntecxhub-E-commerce-store) |
-| **Task Manager** | JavaScript | May 2, 2026 | [Code](https://github.com/UzairBaig991/Syntecxhub-Task-Manager) |
-| **User Management System**<br/><sub>"A modern, full-stack User Management System featuring a secure admin dashboard, real-time user statistics, and comprehensive CRUD operations for managing active and inactive accounts."</sub> | JavaScript | Apr 21, 2026 | [Code](https://github.com/UzairBaig991/Syntecxhub-User-Management-System) |
-| **Weather App**<br/><sub>This is my simple weather app whuch gives the forecasting of about 5 dayds.</sub> | JavaScript | Apr 13, 2026 | [Code](https://github.com/UzairBaig991/Syntecxhub-Weather-App) |
-| **Expense Tracker**<br/><sub>This is the simple Expense Tracker app for my internship project which is about to manage all the expenses and other important things.</sub> | HTML | Apr 13, 2026 | [Code](https://github.com/UzairBaig991/Syntecxhub-Expense-Tracker) |
+| **Notes App**<br/><sub>This is the simple notes app in which the user can delete, add and edit notes.</sub> | JavaScript | Jul 2, 2026 · 4:43 PM PKT | [Code](https://github.com/UzairBaig991/Syntecxhub-Notes-App) |
+| **E commerce store** | JavaScript | May 12, 2026 · 11:35 AM PKT | [Code](https://github.com/UzairBaig991/Syntecxhub-E-commerce-store) |
+| **Task Manager** | JavaScript | May 2, 2026 · 3:39 PM PKT | [Code](https://github.com/UzairBaig991/Syntecxhub-Task-Manager) |
+| **User Management System**<br/><sub>"A modern, full-stack User Management System featuring a secure admin dashboard, real-time user statistics, and comprehensive CRUD operations for managing active and inactive accounts."</sub> | JavaScript | Apr 21, 2026 · 2:15 PM PKT | [Code](https://github.com/UzairBaig991/Syntecxhub-User-Management-System) |
+| **Weather App**<br/><sub>This is my simple weather app whuch gives the forecasting of about 5 dayds.</sub> | JavaScript | Apr 13, 2026 · 11:34 AM PKT | [Code](https://github.com/UzairBaig991/Syntecxhub-Weather-App) |
+| **Expense Tracker**<br/><sub>This is the simple Expense Tracker app for my internship project which is about to manage all the expenses and other important things.</sub> | HTML | Apr 13, 2026 · 9:48 AM PKT | [Code](https://github.com/UzairBaig991/Syntecxhub-Expense-Tracker) |
 
 </details>
 
@@ -225,11 +225,11 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **PDFForge** | PHP | Nov 12, 2026 | [Code](https://github.com/UzairBaig991/PDFForge) |
-| **StockWise AI** | Python | Nov 4, 2026 | [Code](https://github.com/UzairBaig991/StockWise-AI) |
-| **AutoFlow** | TypeScript | Nov 2, 2026 | [Code](https://github.com/UzairBaig991/AutoFlow) |
-| **Enterprise Flow ERP** | TypeScript | Sep 2, 2026 | [Code](https://github.com/UzairBaig991/Enterprise-Flow-ERP) |
-| **Movie Recommendation System** | JavaScript | Aug 15, 2026 | [Code](https://github.com/UzairBaig991/Movie-Recommendation-System) |
+| **StockWise AI** | Python | Dec 10, 2026 · 4:40 PM PKT | [Code](https://github.com/UzairBaig991/StockWise-AI) |
+| **PDFForge** | PHP | Nov 12, 2026 · 1:58 PM PKT | [Code](https://github.com/UzairBaig991/PDFForge) |
+| **AutoFlow** | TypeScript | Nov 2, 2026 · 5:07 PM PKT | [Code](https://github.com/UzairBaig991/AutoFlow) |
+| **Enterprise Flow ERP** | TypeScript | Sep 2, 2026 · 4:34 PM PKT | [Code](https://github.com/UzairBaig991/Enterprise-Flow-ERP) |
+| **Movie Recommendation System** | JavaScript | Aug 15, 2026 · 3:37 PM PKT | [Code](https://github.com/UzairBaig991/Movie-Recommendation-System) |
 
 </details>
 
@@ -239,8 +239,8 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Portfolio**<br/><sub>This is my personal portfolio website in which I can talk about my all the journey from school level to university level.</sub> | HTML | Dec 8, 2026 | [Code](https://github.com/UzairBaig991/Portfolio) |
-| **UzairBaig.github.io** | CSS | Jan 18, 2025 | [Code](https://github.com/UzairBaig991/UzairBaig.github.io) |
+| **Portfolio**<br/><sub>This is my personal portfolio website in which I can talk about my all the journey from school level to university level.</sub> | HTML | Dec 8, 2026 · 6:57 PM PKT | [Code](https://github.com/UzairBaig991/Portfolio) |
+| **UzairBaig.github.io** | CSS | Jan 18, 2025 · 10:01 PM PKT | [Code](https://github.com/UzairBaig991/UzairBaig.github.io) |
 
 </details>
 
@@ -364,14 +364,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twilio + auto- | Dec 10, 11:48 |
+| 🚀 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SVG gauge, O | Dec 10, 11:48 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/uploads | Dec 10, 04:30 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 9, 13:33 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | docs: document env templates, test scripts, and backend security features | Dec 9, 13:33 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 9, 06:48 |
 | 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | Dec 9, 06:48 |
 | 🗑️ | **Portfolio-Updated** | Repository removed or made private | Dec 8, 15:51 |
-| 🚀 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | Dec 8, 15:51 |
-| 🚀 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for Android AP | Dec 4, 10:51 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -422,14 +422,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/u | JavaScript | Dec 9, 2026 |
-| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 9, 2026 |
-| [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | JavaScript | Dec 9, 2026 |
-| [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 |
-| [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 |
-| [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for  | TypeScript | Dec 4, 2026 |
+| [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SV | Python | Dec 10, 2026 · 4:39 PM PKT |
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twil | JavaScript | Dec 10, 2026 · 4:03 PM PKT |
+| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 9, 2026 · 11:49 AM PKT |
+| [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | JavaScript | Dec 9, 2026 · 11:36 AM PKT |
+| [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 · 6:56 PM PKT |
+| [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 · 10:34 AM PKT |
 
-<sub>⏱ Auto-updated Dec 10, 2026 04:30 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 10, 2026 11:48 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics

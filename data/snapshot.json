@@ -1,6 +1,13 @@
 {
+ "StockWise-AI": {
+  "pushed": "2026-12-10T11:40:08Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "Python",
+  "url": "https://github.com/UzairBaig991/StockWise-AI"
+ },
  "Prescripto": {
-  "pushed": "2026-12-09T15:25:05Z",
+  "pushed": "2026-12-10T11:03:09Z",
   "stars": 0,
   "forks": 0,
   "lang": "JavaScript",
@@ -75,13 +82,6 @@
   "forks": 0,
   "lang": "PHP",
   "url": "https://github.com/UzairBaig991/PDFForge"
- },
- "StockWise-AI": {
-  "pushed": "2026-11-04T10:02:16Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "Python",
-  "url": "https://github.com/UzairBaig991/StockWise-AI"
  },
  "AutoFlow": {
   "pushed": "2026-11-02T12:07:03Z",

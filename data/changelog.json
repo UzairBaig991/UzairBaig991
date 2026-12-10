@@ -117,5 +117,19 @@
   "repo": "Prescripto",
   "url": "https://github.com/UzairBaig991/Prescripto",
   "msg": "chore: update frontend/.env WhatsApp config and ignore local backend/uploads"
+ },
+ {
+  "t": "2026-12-10T11:48:47Z",
+  "kind": "push",
+  "repo": "StockWise-AI",
+  "url": "https://github.com/UzairBaig991/StockWise-AI",
+  "msg": "Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SVG gauge, OpenAI Chat API integration, and trained scikit-learn NLU Copilot"
+ },
+ {
+  "t": "2026-12-10T11:48:47Z",
+  "kind": "push",
+  "repo": "Prescripto",
+  "url": "https://github.com/UzairBaig991/Prescripto",
+  "msg": "feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twilio + auto-open) & paper Confirmation Slip"
  }
 ]
