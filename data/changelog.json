@@ -110,5 +110,12 @@
   "repo": "EcoSwap-MAD-Project",
   "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project",
   "msg": "Update app"
+ },
+ {
+  "t": "2026-12-10T04:30:32Z",
+  "kind": "push",
+  "repo": "Prescripto",
+  "url": "https://github.com/UzairBaig991/Prescripto",
+  "msg": "chore: update frontend/.env WhatsApp config and ignore local backend/uploads"
  }
 ]

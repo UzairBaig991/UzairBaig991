@@ -373,6 +373,7 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/uploads | Dec 10, 04:30 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 9, 13:33 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | docs: document env templates, test scripts, and backend security features | Dec 9, 13:33 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 9, 06:48 |
@@ -380,7 +381,6 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 | 🗑️ | **Portfolio-Updated** | Repository removed or made private | Dec 8, 15:51 |
 | 🚀 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | Dec 8, 15:51 |
 | 🚀 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for Android AP | Dec 4, 10:51 |
-| 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | Dec 4, 10:51 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -431,14 +431,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | docs: document env templates, test scripts, and backend security featu | JavaScript | Dec 9, 2026 |
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/u | JavaScript | Dec 9, 2026 |
 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 9, 2026 |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | JavaScript | Dec 9, 2026 |
 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 |
 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 |
 | [**RoyalLudo**](https://github.com/UzairBaig991/RoyalLudo) | Add custom 3D Royal Ludo app icon & install react-native-worklets for  | TypeScript | Dec 4, 2026 |
 
-<sub>⏱ Auto-updated Dec 9, 2026 13:34 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 10, 2026 04:30 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
