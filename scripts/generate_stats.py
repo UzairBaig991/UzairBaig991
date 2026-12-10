@@ -312,8 +312,8 @@ def langs_card_svg(langs):
     return frame(W, H, b)
 
 
-def pin_svg(r):
-    W, H = 490, 150
+def pin_svg(r, commit=None):
+    W, H = 490, 176
     pending = r is None
     name = FEATURED[0] if pending else r["name"]
     lang = None if pending else r.get("language")
@@ -321,21 +321,33 @@ def pin_svg(r):
         (f"A {lang} project. Open the repository to explore the code and README." if lang else "Open the repository to explore the code and README."))
     stars = 0 if pending else r["stargazers_count"]
     forks = 0 if pending else r["forks_count"]
-    when = "" if pending else dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")).strftime("Updated %b %-d, %Y")
+    msg, cdate = commit if commit and commit[0] else (None, None)
+    stamp = None if pending else (cdate or r["pushed_at"])
+    age = None
+    if stamp:
+        age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))).total_seconds() / 86400
+    col = "#8b949e" if age is None else "#28c840" if age < 1 else "#f7b731" if age < 7 else "#6e7681"
+    label = "" if age is None else ("UPDATED TODAY" if age < 1 else "RECENTLY UPDATED" if age < 7 else "UPDATED")
     b = (f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18" fill="none" stroke="url(#gA)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="120 {2*(W+H)-120}">'
          f'<animate attributeName="stroke-dashoffset" from="0" to="-{2*(W+H)}" dur="6s" repeatCount="indefinite"/></rect>'
-         f'<text x="26" y="42" font-family="{FONT}" font-size="20" font-weight="700" fill="url(#gA)">{esc(name)}</text>')
+         f'<text x="26" y="40" font-family="{FONT}" font-size="20" font-weight="700" fill="url(#gA)">{esc(name)}</text>')
+    if stamp:
+        b += (f'<circle cx="{W-30}" cy="34" r="5" fill="{col}">' + (f'<animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/>' if age < 1 else '') + '</circle>'
+              f'<text x="{W-42}" y="38" text-anchor="end" font-family="{MONO}" font-size="11" font-weight="700" fill="{col}">{label}</text>')
     for i, line in enumerate(wrap(desc, 62, 2)):
-        b += f'<text x="26" y="{70+i*20}" font-family="{FONT}" font-size="14" fill="#c9d1d9">{esc(line)}</text>'
-    y = 126
-    x = 26
+        b += f'<text x="26" y="{66+i*19}" font-family="{FONT}" font-size="14" fill="#c9d1d9">{esc(line)}</text>'
+    if msg:
+        b += (f'<rect x="20" y="102" width="{W-40}" height="26" rx="8" fill="#fff" fill-opacity=".05"/>'
+              f'<text x="30" y="119" font-family="{MONO}" font-size="12" fill="#7ee787">↳ {esc(msg[:58])}</text>')
+    y, x = 154, 26
     if lang:
         b += (f'<circle cx="{x+5}" cy="{y-4}" r="5" fill="{LANG_COLORS.get(lang, "#8b949e")}"/>'
               f'<text x="{x+16}" y="{y}" font-family="{FONT}" font-size="13" fill="#e6edf3">{esc(lang)}</text>')
         x += 24 + len(lang) * 8
     b += (f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="13" fill="#f7b731">★ {stars}</text>'
-          f'<text x="{x+52}" y="{y}" font-family="{FONT}" font-size="13" fill="#8b949e">⑂ {forks}</text>'
-          f'<text x="{W-26}" y="{y}" text-anchor="end" font-family="{MONO}" font-size="12" fill="#8b949e">{esc(when)}</text>')
+          f'<text x="{x+52}" y="{y}" font-family="{FONT}" font-size="13" fill="#8b949e">⑂ {forks}</text>')
+    if stamp:
+        b += f'<text x="{W-26}" y="{y}" text-anchor="end" font-family="{MONO}" font-size="12" fill="#8b949e">{esc(pkt(stamp))}</text>'
     return frame(W, H, b)
 
 
@@ -380,7 +392,7 @@ def write_extra(token, days=None):
     by = {r["name"]: r for r in repos}
     for n in FEATURED:
         if n in by:
-            write_svg("pin-" + n, pin_svg(by[n]))
+            write_svg("pin-" + n, pin_svg(by[n], latest_commit(n, token)))
 
 
 # ---------------------------------------------------------------- change detection + radar
@@ -673,6 +685,13 @@ def pretty(name):
     return n.strip("-_ ").replace("-", " ").replace("_", " ")
 
 
+def pkt(iso):
+    """Absolute timestamp in the owner's timezone (never goes stale like 'x hours ago')."""
+    from zoneinfo import ZoneInfo
+    t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo("Asia/Karachi"))
+    return t.strftime("%b %-d, %Y · %-I:%M %p PKT")
+
+
 def short_date(iso):
     return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime("%b %-d, %Y")
 
@@ -807,6 +826,19 @@ def replace_block(text, name, content, inline=False):
     return head + a + sep + content + sep + b + tail
 
 
+def featured_block():
+    """Two-column grid: self-hosted card + live shields badges (fetched by GitHub at view time)."""
+    cells = []
+    for n in FEATURED:
+        u = f"https://github.com/{USER}/{n}"
+        lc = f"https://img.shields.io/github/last-commit/{USER}/{n}?label=last%20commit&style=flat-square&color=36BCF7&labelColor=0d1117"
+        ca = f"https://img.shields.io/github/commit-activity/m/{USER}/{n}?label=commits%2Fmonth&style=flat-square&color=8b5cf6&labelColor=0d1117"
+        cells.append(f'<td width="50%" align="center"><a href="{u}"><img src="assets/pin-{n}.svg" width="100%" alt="{md(n)} repository card"/></a><br/>'
+                     f'<img src="{lc}" alt="Last commit of {md(n)}"/> <img src="{ca}" alt="Monthly commit activity of {md(n)}"/></td>')
+    rows = ["<tr>" + "".join(cells[i:i + 2]) + "</tr>" for i in range(0, len(cells), 2)]
+    return "<table>\n" + "\n".join(rows) + "\n</table>"
+
+
 def projects_block(repos):
     groups = {}
     for r in sorted(repos, key=lambda x: x["pushed_at"], reverse=True):
@@ -817,7 +849,7 @@ def projects_block(repos):
         rows = ["| Project | Language | Updated | Link |", "|---|---|---|---|"]
         for r in groups[k]:
             desc = f"<br/><sub>{md(r['description'])}</sub>" if r.get("description") else ""
-            rows.append(f"| **{md(pretty(r['name']))}**{desc} | {r.get('language') or '–'} | {short_date(r['pushed_at'])} | [Code]({r['html_url']}) |")
+            rows.append(f"| **{md(pretty(r['name']))}**{desc} | {r.get('language') or '–'} | {pkt(r['pushed_at'])} | [Code]({r['html_url']}) |")
         out.append(f"<details{' open' if i == 0 else ''}>\n<summary><b>{emo} {name} ({len(groups[k])})</b></summary>\n<br/>\n\n" + "\n".join(rows) + "\n\n</details>\n")
     return "\n".join(out)
 
@@ -1038,11 +1070,12 @@ def update_readme(token):
     rows = ["| Repository | Latest change | Language | When |", "|---|---|---|---|"]
     for r in repos[:6]:
         msg, when = latest_commit(r["name"], token)
-        rows.append(f"| [**{md(r['name'])}**]({r['html_url']}) | {md((msg or '–')[:70])} | {r.get('language') or '–'} | {short_date(when or r['pushed_at'])} |")
+        rows.append(f"| [**{md(r['name'])}**]({r['html_url']}) | {md((msg or '–')[:70])} | {r.get('language') or '–'} | {pkt(when or r['pushed_at'])} |")
     now = dt.datetime.now(dt.timezone.utc).strftime("%b %-d, %Y %H:%M UTC")
     text = replace_block(text, "RECENT", "\n".join(rows) + f"\n\n<sub>⏱ Auto-updated {now}, follows my latest pushes</sub>")
     text = replace_block(text, "LATEST", " · ".join(f"[{md(r['name'])}]({r['html_url']})" for r in repos[:4]), inline=True)
     text = replace_block(text, "PROJECTS", projects_block(repos))
+    text = replace_block(text, "FEATURED", featured_block())
     try:
         import json
         text = replace_block(text, "CHANGES", changelog_block(json.load(open("data/changelog.json"))))
