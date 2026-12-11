@@ -1,10 +1,17 @@
 {
  "EcoSwap-MAD-Project": {
-  "pushed": "2026-12-10T11:49:28Z",
+  "pushed": "2026-12-11T09:58:38Z",
   "stars": 0,
   "forks": 0,
   "lang": "Dart",
   "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project"
+ },
+ "Prescripto": {
+  "pushed": "2026-12-11T09:58:03Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/UzairBaig991/Prescripto"
  },
  "StockWise-AI": {
   "pushed": "2026-12-10T11:40:08Z",
@@ -12,13 +19,6 @@
   "forks": 0,
   "lang": "Python",
   "url": "https://github.com/UzairBaig991/StockWise-AI"
- },
- "Prescripto": {
-  "pushed": "2026-12-10T11:03:09Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "JavaScript",
-  "url": "https://github.com/UzairBaig991/Prescripto"
  },
  "Smart-Clinic-Management-System": {
   "pushed": "2026-12-09T06:37:10Z",
