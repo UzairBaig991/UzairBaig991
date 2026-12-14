@@ -152,5 +152,19 @@
   "repo": "Prescripto",
   "url": "https://github.com/UzairBaig991/Prescripto",
   "msg": "Document white-paper receipts, Midnight Emerald theme, sanitizer, and live telemetry in README"
+ },
+ {
+  "t": "2026-12-14T10:39:12Z",
+  "kind": "push",
+  "repo": "Prescripto",
+  "url": "https://github.com/UzairBaig991/Prescripto",
+  "msg": "Redesign dark mode as Midnight Indigo with readable, consistent colours"
+ },
+ {
+  "t": "2026-12-14T10:39:12Z",
+  "kind": "push",
+  "repo": "Enterprise-Flow-ERP",
+  "url": "https://github.com/UzairBaig991/Enterprise-Flow-ERP",
+  "msg": "Update"
  }
 ]

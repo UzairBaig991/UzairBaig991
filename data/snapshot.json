@@ -1,17 +1,24 @@
 {
+ "Prescripto": {
+  "pushed": "2026-12-14T10:29:04Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/UzairBaig991/Prescripto"
+ },
+ "Enterprise-Flow-ERP": {
+  "pushed": "2026-12-14T09:34:57Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "TypeScript",
+  "url": "https://github.com/UzairBaig991/Enterprise-Flow-ERP"
+ },
  "EcoSwap-MAD-Project": {
   "pushed": "2026-12-11T09:58:38Z",
   "stars": 0,
   "forks": 0,
   "lang": "Dart",
   "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project"
- },
- "Prescripto": {
-  "pushed": "2026-12-11T09:58:03Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "JavaScript",
-  "url": "https://github.com/UzairBaig991/Prescripto"
  },
  "StockWise-AI": {
   "pushed": "2026-12-10T11:40:08Z",
@@ -145,13 +152,6 @@
   "forks": 0,
   "lang": "JavaScript",
   "url": "https://github.com/UzairBaig991/Type-Forge"
- },
- "Enterprise-Flow-ERP": {
-  "pushed": "2026-09-02T11:34:56Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "TypeScript",
-  "url": "https://github.com/UzairBaig991/Enterprise-Flow-ERP"
  },
  "MediCare-": {
   "pushed": "2026-08-28T05:48:03Z",

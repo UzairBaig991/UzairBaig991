@@ -52,7 +52,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [StockWise-AI](https://github.com/UzairBaig991/StockWise-AI) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[Prescripto](https://github.com/UzairBaig991/Prescripto) · [Enterprise-Flow-ERP](https://github.com/UzairBaig991/Enterprise-Flow-ERP) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [StockWise-AI](https://github.com/UzairBaig991/StockWise-AI)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -144,7 +144,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Prescripto** | JavaScript | Dec 11, 2026 · 2:58 PM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
+| **Prescripto** | JavaScript | Dec 14, 2026 · 3:29 PM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
 | **Smart Clinic Management System** | JavaScript | Dec 9, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
 | **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 · 4:27 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
 | **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 · 3:52 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
@@ -225,10 +225,10 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
+| **Enterprise Flow ERP** | TypeScript | Dec 14, 2026 · 2:34 PM PKT | [Code](https://github.com/UzairBaig991/Enterprise-Flow-ERP) |
 | **StockWise AI** | Python | Dec 10, 2026 · 4:40 PM PKT | [Code](https://github.com/UzairBaig991/StockWise-AI) |
 | **PDFForge** | PHP | Nov 12, 2026 · 1:58 PM PKT | [Code](https://github.com/UzairBaig991/PDFForge) |
 | **AutoFlow** | TypeScript | Nov 2, 2026 · 5:07 PM PKT | [Code](https://github.com/UzairBaig991/AutoFlow) |
-| **Enterprise Flow ERP** | TypeScript | Sep 2, 2026 · 4:34 PM PKT | [Code](https://github.com/UzairBaig991/Enterprise-Flow-ERP) |
 | **Movie Recommendation System** | JavaScript | Aug 15, 2026 · 3:37 PM PKT | [Code](https://github.com/UzairBaig991/Movie-Recommendation-System) |
 
 </details>
@@ -364,14 +364,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | Dec 14, 10:39 |
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Redesign dark mode as Midnight Indigo with readable, consistent colours | Dec 14, 10:39 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Document white-paper receipts, Midnight Emerald theme, sanitizer, and live telem | Dec 11, 10:08 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 11, 10:08 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 10, 20:05 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twilio + auto- | Dec 10, 11:48 |
 | 🚀 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SVG gauge, O | Dec 10, 11:48 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/uploads | Dec 10, 04:30 |
-| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 9, 13:33 |
-| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | docs: document env templates, test scripts, and backend security features | Dec 9, 13:33 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -422,14 +422,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Redesign dark mode as Midnight Indigo with readable, consistent colour | JavaScript | Dec 14, 2026 · 3:29 PM PKT |
+| [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | TypeScript | Dec 14, 2026 · 2:34 PM PKT |
 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 11, 2026 · 2:58 PM PKT |
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Document white-paper receipts, Midnight Emerald theme, sanitizer, and  | JavaScript | Dec 11, 2026 · 2:56 PM PKT |
 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SV | Python | Dec 10, 2026 · 4:39 PM PKT |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | JavaScript | Dec 9, 2026 · 11:36 AM PKT |
 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 · 6:56 PM PKT |
-| [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Update | JavaScript | Dec 4, 2026 · 10:34 AM PKT |
 
-<sub>⏱ Auto-updated Dec 13, 2026 23:05 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 14, 2026 10:39 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
