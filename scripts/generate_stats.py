@@ -785,7 +785,7 @@ def activity_chart_svg(repos):
 
 
 def stat_row_svg(n_repos):
-    cards = [(str(n_repos), "Public Repositories", "#36BCF7", "#8b5cf6"), ("2", "Internships", "#8b5cf6", "#db61a2"),
+    cards = [(str(n_repos), "Public Repositories", "#36BCF7", "#8b5cf6"), ("3", "Internships", "#8b5cf6", "#db61a2"),
              ("6", "Core Technologies", "#28c840", "#36BCF7"), ("1", "Cisco C++ Certificate", "#f7b731", "#ff7b72")]
     W, Hh, cw = 1000, 150, 215
     gap = (W - 80 - 4 * cw) / 3
@@ -920,7 +920,7 @@ def terminal_svg(info, commits):
     if info is None:
         return placeholder_svg(1000, 400, "Developer terminal")
     fs, cw, lh = 16, 9.6, 27
-    lines = [("cmd", "whoami"), ("out", "uzair-baig · software engineer · aspiring UI/UX designer"),
+    lines = [("cmd", "whoami"), ("out", "uzair-baig · full-stack & mobile developer"),
              ("cmd", "cat stats.json"),
              ("out", f'{{ "repos": {info["repos"]}, "commits": {info["commits"]}, "followers": {info["followers"]}, "streak": "{info["streak"]} days" }}'),
              ("cmd", "ls ~/skills"), ("out", "c++  python  react  node  flutter  kotlin  figma"),

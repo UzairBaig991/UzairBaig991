@@ -1,5 +1,4 @@
-<!-- Profile README for github.com/UzairBaig991
-     Search for "EDIT:" to find details you can still personalize. -->
+<!-- Profile README for github.com/UzairBaig991 -->
 
 <div align="center">
 
@@ -36,13 +35,13 @@
 
 > *"I turn ideas into clean, working software, and I'm growing into a designer who cares how it feels to use."*
 
-Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software Engineering** student at **Riphah International University** (Rawalpindi) with hands-on experience from **two internships** and a **Cisco C++ certification**. I build web apps, mobile apps, AI tools and system simulators, and my goal is to become a **UI/UX Designer** who can also write the code behind the design.
+Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software Engineering** student at **Riphah International University** (Rawalpindi) with hands-on experience from **three internships** and a **Cisco C++ certification**. I build web apps, mobile apps, AI tools and system simulators, and I work as a **full-stack and mobile developer** who cares about UI/UX as much as the code behind it.
 
 <div align="center">
 
-| 🎓 Studying | 💼 Internships | 📜 Certified | 📦 Projects | 🎯 Goal |
+| 🎓 Studying | 💼 Internships | 📜 Certified | 📦 Projects | 🎯 Focus |
 |:---:|:---:|:---:|:---:|:---:|
-| **BS Software Engineering** | **2** (Arch Technologies, Syntecxhub) | **Cisco C++** | **50+ repos** | **UI/UX Designer** |
+| **BS Software Engineering** | **3** (Crixsoft, Syntecxhub, Arch Technologies) | **Cisco C++** | **50+ repos** | **Full-Stack & Mobile** |
 
 </div>
 
@@ -74,7 +73,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 <div align="center">
 
-<img src="assets/stats.svg" width="100%" alt="Profile stats: 50+ repositories, 2 internships, 6 core technologies, 1 Cisco certificate"/>
+<img src="assets/stats.svg" width="100%" alt="Profile stats: 50+ repositories, 3 internships, 6 core technologies, 1 Cisco certificate"/>
 
 </div>
 
@@ -267,24 +266,30 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 <a name="experience"></a>
 <img src="assets/h-experience.svg" width="100%" alt="💼 Internship Experience"/>
 
-<!-- EDIT: add your exact role titles and dates in place of the "Intern" lines. -->
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🏢 Arch Technologies
-**Intern** · *add dates here*
+### 📱 Crixsoft Solution
+**Android App Development Intern** · Jul – Aug 2026 · Online
 
-Hands-on industry experience working on real software tasks and building practical skills in a professional environment.
+Completed a one-month internship, applying mobile UI principles and building Android projects.
 
 </td>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 
-### 🏢 Syntecxhub
-**Intern** · *add dates here*
+### 🧩 Syntecxhub
+**Web Development Intern** · 2026
 
-Delivered a series of real-world projects: <a href="https://github.com/UzairBaig991/Syntecxhub-E-commerce-store">E-commerce Store</a>, <a href="https://github.com/UzairBaig991/Syntecxhub-Task-Manager">Task Manager</a>, <a href="https://github.com/UzairBaig991/Syntecxhub-User-Management-System">User Management System</a>, <a href="https://github.com/UzairBaig991/Syntecxhub-Weather-App">Weather App</a>, <a href="https://github.com/UzairBaig991/Syntecxhub-Expense-Tracker">Expense Tracker</a> and <a href="https://github.com/UzairBaig991/Syntecxhub-Notes-App">Notes App</a>.
+Built six web projects with React, Node.js, Express and MongoDB: [User Management System](https://github.com/UzairBaig991/Syntecxhub-User-Management-System), [E-commerce Store](https://github.com/UzairBaig991/Syntecxhub-E-commerce-store), [Task Manager](https://github.com/UzairBaig991/Syntecxhub-Task-Manager), [Notes App](https://github.com/UzairBaig991/Syntecxhub-Notes-App), [Weather App](https://github.com/UzairBaig991/Syntecxhub-Weather-App) and [Expense Tracker](https://github.com/UzairBaig991/Syntecxhub-Expense-Tracker).
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 Arch Technologies
+**Web Development Intern** · Mar – Apr 2026 · Islamabad
+
+Completed an 8-week internship and training program, gaining practical full-stack experience on web projects.
 
 </td>
 </tr>
@@ -299,21 +304,19 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 
 | Certificate | Issuer | Skills |
 |:---:|:---:|:---:|
-| 🏅 **C++ Certification** | **Cisco** | C++ programming · Problem solving · Object-oriented concepts |
+| 🏅 **Programming Essentials in C++** (2023–2024) | **Cisco Networking Academy** | C++ programming · Problem solving · Object-oriented concepts |
 
 ![Cisco](https://img.shields.io/badge/Cisco-C%2B%2B%20Certified-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 </div>
 
-<!-- EDIT: add the full certificate title, year and credential link. -->
-
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 <a name="education"></a>
 <img src="assets/h-education.svg" width="100%" alt="🎓 Education"/>
 
-- 🏫 **BS Software Engineering**, **Riphah International University**, Rawalpindi *(in progress)*
+- 🏫 **BS Software Engineering**, **Riphah International University**, 2023 – 2027 *(expected)*
 - 📘 **Coursework:** Data Structures & Algorithms, Operating Systems, Artificial Intelligence, Compiler Construction, Web Programming, Mobile App Development, HCI & Computer Graphics, Computer Organization, Assembly Language
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -341,10 +344,10 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 ### 🤝 Why Work With Me
 
 - ✅ **I ship real projects.** 50+ repositories across web, mobile, AI and systems
-- ✅ **Industry-tested.** Internship experience at Arch Technologies and Syntecxhub
+- ✅ **Industry-tested.** Internships at Crixsoft Solution, Syntecxhub and Arch Technologies
 - ✅ **Strong fundamentals.** Cisco C++ certified, with a solid DSA, OS and compiler background
 - ✅ **Design-minded.** I care about how software looks and feels, not just how it runs
-- ✅ **Always learning.** Actively growing toward a UI/UX career
+- ✅ **Always learning.** Actively improving my full-stack, mobile and UI/UX skills
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -464,18 +467,16 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
-
 <a name="roadmap"></a>
 <img src="assets/h-roadmap.svg" width="100%" alt="🎯 Goals & Roadmap"/>
 
 - [x] Build 50+ projects across web, mobile, AI and systems
 - [x] Launch a personal portfolio website
-- [x] Complete internships at Arch Technologies and Syntecxhub
+- [x] Complete internships at Arch Technologies, Syntecxhub and Crixsoft Solution
 - [x] Earn the Cisco C++ certification
-- [ ] Grow into a professional UI/UX Designer
+- [ ] Deepen my UI/UX design skills
 - [ ] Contribute to open-source projects
-- [ ] Land a software or design role
+- [ ] Land a full-stack or mobile development role
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -484,7 +485,7 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 
 <div align="center">
 
-I'm open to **internships, collaborations and freelance work**. If you have an idea or a team that needs a motivated developer-designer, let's talk!
+I'm open to **internships, collaborations and freelance work**. If you have an idea or a team that needs a motivated full-stack and mobile developer, let's talk!
 
 <br/>
 
