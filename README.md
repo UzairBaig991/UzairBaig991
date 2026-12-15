@@ -51,7 +51,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[Prescripto](https://github.com/UzairBaig991/Prescripto) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[Portfolio](https://github.com/UzairBaig991/Portfolio) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -191,7 +191,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **EcoSwap MAD Project** | Dart | Dec 15, 2026 · 9:36 AM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **EcoSwap MAD Project** | Dart | Dec 15, 2026 · 1:55 PM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
 | **RoyalLudo** | TypeScript | Dec 4, 2026 · 10:07 AM PKT | [Code](https://github.com/UzairBaig991/RoyalLudo) |
 | **LudoVerse** | TypeScript | Nov 13, 2026 · 4:54 PM PKT | [Code](https://github.com/UzairBaig991/LudoVerse) |
 | **Mobile App Development** | Dart | Nov 13, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
@@ -238,7 +238,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Portfolio**<br/><sub>This is my personal portfolio website in which I can talk about my all the journey from school level to university level.</sub> | HTML | Dec 8, 2026 · 6:57 PM PKT | [Code](https://github.com/UzairBaig991/Portfolio) |
+| **Portfolio**<br/><sub>This is my personal portfolio website in which I can talk about my all the journey from school level to university level.</sub> | HTML | Dec 15, 2026 · 5:22 PM PKT | [Code](https://github.com/UzairBaig991/Portfolio) |
 | **UzairBaig.github.io** | CSS | Jan 18, 2025 · 10:01 PM PKT | [Code](https://github.com/UzairBaig991/UzairBaig.github.io) |
 
 </details>
@@ -367,14 +367,14 @@ Completed an 8-week internship and training program, gaining practical full-stac
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Add changes | Dec 15, 12:23 |
+| 🚀 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Update CV: add Syntecxhub internship, recent projects and new photo | Dec 15, 12:23 |
 | 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | Update | Dec 15, 07:56 |
 | 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | Dec 15, 07:56 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 15, 07:56 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Update | Dec 15, 07:56 |
 | 🚀 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | Dec 14, 10:39 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Redesign dark mode as Midnight Indigo with readable, consistent colours | Dec 14, 10:39 |
-| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Document white-paper receipts, Midnight Emerald theme, sanitizer, and live telem | Dec 11, 10:08 |
-| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 11, 10:08 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -425,14 +425,14 @@ Completed an 8-week internship and training program, gaining practical full-stac
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
+| [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Update CV: add Syntecxhub internship, recent projects and new photo | HTML | Dec 15, 2026 · 5:22 PM PKT |
+| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Add changes | Dart | Dec 15, 2026 · 1:55 PM PKT |
 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Update | JavaScript | Dec 15, 2026 · 9:50 AM PKT |
-| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 15, 2026 · 9:22 AM PKT |
 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | JavaScript | Dec 14, 2026 · 7:36 PM PKT |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | Update | JavaScript | Dec 14, 2026 · 5:35 PM PKT |
 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | TypeScript | Dec 14, 2026 · 2:34 PM PKT |
-| [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SV | Python | Dec 10, 2026 · 4:39 PM PKT |
 
-<sub>⏱ Auto-updated Dec 15, 2026 07:56 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 15, 2026 12:23 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
