@@ -100,8 +100,8 @@ def skills_map():
 STEPS = [
     ("2024", "#36BCF7", ["Started shipping code", "DSA, Assembly & COA labs", "First collaboration project"]),
     ("2025", "#8b5cf6", ["Algorithms, HCI & Graphics", "First full-stack app: Prescripto", "Web & mobile projects"]),
-    ("2026", "#28c840", ["50+ projects shipped", "Internships: Arch Technologies, Syntecxhub", "Cisco C++ certified"]),
-    ("Next", "#f7b731", ["Growing into UI / UX design", "Bigger, polished products", "Open-source contributions"]),
+    ("2026", "#28c840", ["50+ projects shipped", "Internships at Arch, Crixsoft & Syntecxhub", "Cisco C++ certified"]),
+    ("Next", "#f7b731", ["Full-stack or mobile role", "Bigger, polished products", "Open-source contributions"]),
 ]
 
 
