@@ -52,7 +52,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[Prescripto](https://github.com/UzairBaig991/Prescripto) · [Enterprise-Flow-ERP](https://github.com/UzairBaig991/Enterprise-Flow-ERP) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [StockWise-AI](https://github.com/UzairBaig991/StockWise-AI)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[Prescripto](https://github.com/UzairBaig991/Prescripto) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator) · [Smart-Clinic-Management-System](https://github.com/UzairBaig991/Smart-Clinic-Management-System)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -144,8 +144,8 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Prescripto** | JavaScript | Dec 14, 2026 · 3:29 PM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
-| **Smart Clinic Management System** | JavaScript | Dec 9, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
+| **Prescripto** | JavaScript | Dec 15, 2026 · 9:50 AM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
+| **Smart Clinic Management System** | JavaScript | Dec 14, 2026 · 5:35 PM PKT | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
 | **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 · 4:27 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
 | **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 · 3:52 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
 | **Type Forge** | JavaScript | Sep 24, 2026 · 3:44 PM PKT | [Code](https://github.com/UzairBaig991/Type-Forge) |
@@ -167,7 +167,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **OS Simulator** | JavaScript | Dec 4, 2026 · 10:35 AM PKT | [Code](https://github.com/UzairBaig991/OS-Simulator) |
+| **OS Simulator** | JavaScript | Dec 14, 2026 · 7:44 PM PKT | [Code](https://github.com/UzairBaig991/OS-Simulator) |
 | **Artificial Intelligence Lab**<br/><sub>In this repository, i have uploaded my AI lab tasks in which i can create the simple programs using python and other languages.</sub> | Python | Nov 18, 2026 · 3:28 PM PKT | [Code](https://github.com/UzairBaig991/Artificial-Intelligence-Lab) |
 | **Lexical Analyzer** | C++ | Nov 18, 2026 · 1:41 PM PKT | [Code](https://github.com/UzairBaig991/Lexical-Analyzer) |
 | **WebProgramming10th Week** | PHP | Oct 29, 2026 · 5:02 PM PKT | [Code](https://github.com/UzairBaig991/WebProgramming10th-Week) |
@@ -192,7 +192,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **EcoSwap MAD Project** | Dart | Dec 11, 2026 · 2:58 PM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
+| **EcoSwap MAD Project** | Dart | Dec 15, 2026 · 9:36 AM PKT | [Code](https://github.com/UzairBaig991/EcoSwap-MAD-Project) |
 | **RoyalLudo** | TypeScript | Dec 4, 2026 · 10:07 AM PKT | [Code](https://github.com/UzairBaig991/RoyalLudo) |
 | **LudoVerse** | TypeScript | Nov 13, 2026 · 4:54 PM PKT | [Code](https://github.com/UzairBaig991/LudoVerse) |
 | **Mobile App Development** | Dart | Nov 13, 2026 · 11:37 AM PKT | [Code](https://github.com/UzairBaig991/Mobile-App-Development) |
@@ -364,14 +364,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | Update | Dec 15, 07:56 |
+| 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | Dec 15, 07:56 |
+| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 15, 07:56 |
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Update | Dec 15, 07:56 |
 | 🚀 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | Dec 14, 10:39 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Redesign dark mode as Midnight Indigo with readable, consistent colours | Dec 14, 10:39 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Document white-paper receipts, Midnight Emerald theme, sanitizer, and live telem | Dec 11, 10:08 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 11, 10:08 |
-| 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 10, 20:05 |
-| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | feat: upgrade WhatsApp to full formal Letter Engine (Meta Cloud + Twilio + auto- | Dec 10, 11:48 |
-| 🚀 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SVG gauge, O | Dec 10, 11:48 |
-| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | chore: update frontend/.env WhatsApp config and ignore local backend/uploads | Dec 10, 04:30 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -422,14 +422,14 @@ Delivered a series of real-world projects: <a href="https://github.com/UzairBaig
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Redesign dark mode as Midnight Indigo with readable, consistent colour | JavaScript | Dec 14, 2026 · 3:29 PM PKT |
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Update | JavaScript | Dec 15, 2026 · 9:50 AM PKT |
+| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 15, 2026 · 9:22 AM PKT |
+| [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | JavaScript | Dec 14, 2026 · 7:36 PM PKT |
+| [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | Update | JavaScript | Dec 14, 2026 · 5:35 PM PKT |
 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | TypeScript | Dec 14, 2026 · 2:34 PM PKT |
-| [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dart | Dec 11, 2026 · 2:58 PM PKT |
 | [**StockWise-AI**](https://github.com/UzairBaig991/StockWise-AI) | Add 60fps HTML5 neural canvas hero, 3D-tilt count-up KPIs, animated SV | Python | Dec 10, 2026 · 4:39 PM PKT |
-| [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | docs(readme): add keyboard shortcuts and REST API endpoints reference | JavaScript | Dec 9, 2026 · 11:36 AM PKT |
-| [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Add README, .nojekyll, and GitHub Pages deployment workflow | HTML | Dec 8, 2026 · 6:56 PM PKT |
 
-<sub>⏱ Auto-updated Dec 14, 2026 10:39 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 15, 2026 07:56 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics

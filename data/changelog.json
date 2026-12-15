@@ -166,5 +166,33 @@
   "repo": "Enterprise-Flow-ERP",
   "url": "https://github.com/UzairBaig991/Enterprise-Flow-ERP",
   "msg": "Update"
+ },
+ {
+  "t": "2026-12-15T07:56:05Z",
+  "kind": "push",
+  "repo": "Prescripto",
+  "url": "https://github.com/UzairBaig991/Prescripto",
+  "msg": "Update"
+ },
+ {
+  "t": "2026-12-15T07:56:05Z",
+  "kind": "push",
+  "repo": "EcoSwap-MAD-Project",
+  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project",
+  "msg": "Update app"
+ },
+ {
+  "t": "2026-12-15T07:56:05Z",
+  "kind": "push",
+  "repo": "OS-Simulator",
+  "url": "https://github.com/UzairBaig991/OS-Simulator",
+  "msg": "Enhancement"
+ },
+ {
+  "t": "2026-12-15T07:56:05Z",
+  "kind": "push",
+  "repo": "Smart-Clinic-Management-System",
+  "url": "https://github.com/UzairBaig991/Smart-Clinic-Management-System",
+  "msg": "Update"
  }
 ]

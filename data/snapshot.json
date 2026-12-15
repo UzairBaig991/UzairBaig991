@@ -1,10 +1,31 @@
 {
  "Prescripto": {
-  "pushed": "2026-12-14T10:29:04Z",
+  "pushed": "2026-12-15T04:50:13Z",
   "stars": 0,
   "forks": 0,
   "lang": "JavaScript",
   "url": "https://github.com/UzairBaig991/Prescripto"
+ },
+ "EcoSwap-MAD-Project": {
+  "pushed": "2026-12-15T04:36:57Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "Dart",
+  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project"
+ },
+ "OS-Simulator": {
+  "pushed": "2026-12-14T14:44:27Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/UzairBaig991/OS-Simulator"
+ },
+ "Smart-Clinic-Management-System": {
+  "pushed": "2026-12-14T12:35:29Z",
+  "stars": 0,
+  "forks": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/UzairBaig991/Smart-Clinic-Management-System"
  },
  "Enterprise-Flow-ERP": {
   "pushed": "2026-12-14T09:34:57Z",
@@ -13,13 +34,6 @@
   "lang": "TypeScript",
   "url": "https://github.com/UzairBaig991/Enterprise-Flow-ERP"
  },
- "EcoSwap-MAD-Project": {
-  "pushed": "2026-12-11T09:58:38Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "Dart",
-  "url": "https://github.com/UzairBaig991/EcoSwap-MAD-Project"
- },
  "StockWise-AI": {
   "pushed": "2026-12-10T11:40:08Z",
   "stars": 0,
@@ -27,26 +41,12 @@
   "lang": "Python",
   "url": "https://github.com/UzairBaig991/StockWise-AI"
  },
- "Smart-Clinic-Management-System": {
-  "pushed": "2026-12-09T06:37:10Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "JavaScript",
-  "url": "https://github.com/UzairBaig991/Smart-Clinic-Management-System"
- },
  "Portfolio": {
   "pushed": "2026-12-08T13:57:58Z",
   "stars": 0,
   "forks": 0,
   "lang": "HTML",
   "url": "https://github.com/UzairBaig991/Portfolio"
- },
- "OS-Simulator": {
-  "pushed": "2026-12-04T05:35:01Z",
-  "stars": 0,
-  "forks": 0,
-  "lang": "JavaScript",
-  "url": "https://github.com/UzairBaig991/OS-Simulator"
  },
  "RoyalLudo": {
   "pushed": "2026-12-04T05:07:24Z",
