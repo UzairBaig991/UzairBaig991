@@ -51,7 +51,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | <!-- LATEST:START -->[OS-Simulator](https://github.com/UzairBaig991/OS-Simulator) · [Portfolio](https://github.com/UzairBaig991/Portfolio) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project) · [Prescripto](https://github.com/UzairBaig991/Prescripto)<!-- LATEST:END --> |
+| 🔭 **Currently working on** | <!-- LATEST:START -->[Prescripto](https://github.com/UzairBaig991/Prescripto) · [OS-Simulator](https://github.com/UzairBaig991/OS-Simulator) · [Portfolio](https://github.com/UzairBaig991/Portfolio) · [EcoSwap-MAD-Project](https://github.com/UzairBaig991/EcoSwap-MAD-Project)<!-- LATEST:END --> |
 | 🌱 **Learning** | UI/UX design, Figma, advanced web & mobile development |
 | 🤝 **Open to** | Internships, collaborations, freelance projects |
 | 💬 **Ask me about** | Web development, Android apps, C++, DSA, UI design |
@@ -143,7 +143,7 @@ Hi, I'm **Uzair Baig** from **Rawalpindi, Pakistan 🇵🇰**, a **BS Software E
 
 | Project | Language | Updated | Link |
 |---|---|---|---|
-| **Prescripto** | JavaScript | Dec 15, 2026 · 9:50 AM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
+| **Prescripto** | JavaScript | Dec 17, 2026 · 1:17 PM PKT | [Code](https://github.com/UzairBaig991/Prescripto) |
 | **Smart Clinic Management System** | JavaScript | Dec 14, 2026 · 5:35 PM PKT | [Code](https://github.com/UzairBaig991/Smart-Clinic-Management-System) |
 | **Web Programming LabTask VoiceAssistant** | JavaScript | Sep 24, 2026 · 4:27 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-LabTask-VoiceAssistant) |
 | **Web Programming lab Task Cadence** | HTML | Sep 24, 2026 · 3:52 PM PKT | [Code](https://github.com/UzairBaig991/Web-Programming-lab-Task-Cadence) |
@@ -367,6 +367,7 @@ Completed an 8-week internship and training program, gaining practical full-stac
 <!-- CHANGES:START -->
 | | Repository | What changed | Detected (UTC) |
 |---|---|---|---|
+| 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Add pharmacy, letters and expenses | Dec 17, 08:48 |
 | 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | Dec 16, 14:33 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Add changes | Dec 15, 12:23 |
 | 🚀 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Update CV: add Syntecxhub internship, recent projects and new photo | Dec 15, 12:23 |
@@ -374,7 +375,6 @@ Completed an 8-week internship and training program, gaining practical full-stac
 | 🚀 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | Dec 15, 07:56 |
 | 🚀 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Update app | Dec 15, 07:56 |
 | 🚀 | [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Update | Dec 15, 07:56 |
-| 🚀 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | Dec 14, 10:39 |
 <!-- CHANGES:END -->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -425,14 +425,14 @@ Completed an 8-week internship and training program, gaining practical full-stac
 <!-- RECENT:START -->
 | Repository | Latest change | Language | When |
 |---|---|---|---|
+| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Add pharmacy, letters and expenses | JavaScript | Dec 17, 2026 · 1:17 PM PKT |
 | [**OS-Simulator**](https://github.com/UzairBaig991/OS-Simulator) | Enhancement | CSS | Dec 16, 2026 · 12:47 PM PKT |
 | [**Portfolio**](https://github.com/UzairBaig991/Portfolio) | Update CV: add Syntecxhub internship, recent projects and new photo | HTML | Dec 15, 2026 · 5:22 PM PKT |
 | [**EcoSwap-MAD-Project**](https://github.com/UzairBaig991/EcoSwap-MAD-Project) | Add changes | Dart | Dec 15, 2026 · 1:55 PM PKT |
-| [**Prescripto**](https://github.com/UzairBaig991/Prescripto) | Update | JavaScript | Dec 15, 2026 · 9:50 AM PKT |
 | [**Smart-Clinic-Management-System**](https://github.com/UzairBaig991/Smart-Clinic-Management-System) | Update | JavaScript | Dec 14, 2026 · 5:35 PM PKT |
 | [**Enterprise-Flow-ERP**](https://github.com/UzairBaig991/Enterprise-Flow-ERP) | Update | TypeScript | Dec 14, 2026 · 2:34 PM PKT |
 
-<sub>⏱ Auto-updated Dec 17, 2026 02:32 UTC, follows my latest pushes</sub>
+<sub>⏱ Auto-updated Dec 17, 2026 08:48 UTC, follows my latest pushes</sub>
 <!-- RECENT:END -->
 
 ### 📈 Contribution Analytics
